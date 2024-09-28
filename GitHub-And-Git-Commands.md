@@ -33,16 +33,16 @@ Commit State( or Repository): Once the files are staged, we can commit them. Thi
 
 **1.Setup your name**
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/config1.png)
 
 **2.Setup your email**
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config-gmail.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/config-gmail.png)
 
 **_After configuration, Git bash :_**
 
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/after-config.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/after-config.png)
 
 
 # Upload into remote 
@@ -52,46 +52,46 @@ _Upload the local code changes to a remote git repository by saving updates_
 **Steps**
 * Creates a new Git repository to track changes in the project files
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide-9.png)
+https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide-9.png
 
 * Preparing(staging) the File for Save and Adding it to the Git Repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide10_img5.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide10_img5.png)
 
 * Saving the Changes to the Git Repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide11_img6.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide11_img6.png)
 
 * .git file will be created
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide12_img7.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide12_img7.png)
 
 * Create/Login to the GitHub
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide13_img8.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide13_img8.png)
 
 * Create a new remote repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide14_img9.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide14_img9.png)
 
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide15_img10.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide15_img10.png)
 
 
 * Linking Local Project to a Remote Repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide16_img11.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide16_img11.png)
 
 * Uploading  Local Changes to the Remote Repository On The Master Branch
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide17_img12.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide17_img12.png)
 
 * Visible at GitHub as remote repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide18_img13.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide18_img13.png)
 
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide19_img15.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide19_img15.png)
 
 # Cloning
 _Copy (clone) an Existing Repository to Local Machine_
@@ -100,11 +100,11 @@ _Copying an existing repository from remote server to create a local copy._
 **Steps**
 * URL of the repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide21_img16.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide21_img16.png)
 
 * Creating Local Copy of a Remote Repository
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide22_img17.png)
+![](https://github.com/sujaysubhash/GitHub-and-Git-commands/blob/master/images/slide22_img17.png)
 
 * Remote repository is cloned in the local machine
 
